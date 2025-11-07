@@ -1,0 +1,172 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+h1 {
+  color: #bb86fc;
+}
+
+.search-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.search-form input {
+  flex-grow: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #333;
+  border-radius: 8px 0 0 8px;
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+}
+
+.search-form button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  background-color: #bb86fc;
+  color: #121212;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  font-weight: bold;
+}
+
+.error {
+  color: #cf6679;
+}
+
+.user-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 24px;
+  margin-top: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #bb86fc;
+}
+
+.user-card h2 {
+  margin: 15px 0 5px;
+  font-size: 1.5rem;
+}
+
+.user-card p {
+  color: #aaa;
+  margin-top: 0;
+}
+
+.user-card ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.user-card li {
+  text-align: center;
+}
+
+.user-card a {
+  background-color: #03dac6;
+  color: #121212;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.user-card a:hover {
+  background-color: #3fefe3;
+}
+
+/* ... (Aapki purani CSS upar rahegi) ... */
+
+.user-card .card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.user-card .fav-button {
+  background-color: #ffb800;
+  color: #121212;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.favorites-section {
+  margin-top: 40px;
+  width: 100%;
+}
+
+.favorites-section h2 {
+  color: #03dac6;
+  border-bottom: 2px solid #03dac6;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 15px;
+}
+
+.favorite-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.favorite-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.favorite-card .remove-button {
+  background-color: #cf6679;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-top: 8px;
+  width: 100%;
+}
